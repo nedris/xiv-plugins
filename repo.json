@@ -140,7 +140,7 @@
         "Author":  "Nedris",
         "Name":  "Lookbook",
         "InternalName":  "Lookbook",
-        "AssemblyVersion":  "0.1.1.0",
+        "AssemblyVersion":  "0.1.2.0",
         "Description":  "Shows a picture of a Glamourer design or a Penumbra mod next to their window: the one you selected, or the one under the mouse, including in the design drop-downs of Glamourer\u0027s automation. Take the picture in game, paste it or pick a file.",
         "ApplicableVersion":  "any",
         "Tags":  [
@@ -162,6 +162,6 @@
         "IsHide":  false,
         "IsTestingExclusive":  false,
         "DownloadCount":  0,
-        "LastUpdate":  "1797743903"
+        "LastUpdate":  "1797744723"
     }
 ]
