@@ -135,5 +135,33 @@
         "IsTestingExclusive":  false,
         "DownloadCount":  0,
         "LastUpdate":  "1792939369"
+    },
+    {
+        "Author":  "Nedris",
+        "Name":  "Lookbook",
+        "InternalName":  "Lookbook",
+        "AssemblyVersion":  "0.1.0.0",
+        "Description":  "Shows a picture of a Glamourer design or a Penumbra mod next to their window: the one you selected, or the one under the mouse, including in the design drop-downs of Glamourer\u0027s automation. Take the picture in game, paste it or pick a file.",
+        "ApplicableVersion":  "any",
+        "Tags":  [
+                     "glamourer",
+                     "penumbra",
+                     "preview",
+                     "utility"
+                 ],
+        "DalamudApiLevel":  15,
+        "LoadRequiredState":  0,
+        "LoadSync":  false,
+        "CanUnloadAsync":  false,
+        "LoadPriority":  0,
+        "Punchline":  "Pictures of your Glamourer designs and Penumbra mods.",
+        "AcceptsFeedback":  true,
+        "DownloadLinkInstall":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Lookbook/latest.zip",
+        "DownloadLinkUpdate":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Lookbook/latest.zip",
+        "DownloadLinkTesting":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Lookbook/latest.zip",
+        "IsHide":  false,
+        "IsTestingExclusive":  false,
+        "DownloadCount":  0,
+        "LastUpdate":  "1797742667"
     }
 ]
