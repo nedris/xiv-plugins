@@ -140,7 +140,7 @@
         "Author":  "Nedris",
         "Name":  "Lookbook",
         "InternalName":  "Lookbook",
-        "AssemblyVersion":  "0.2.5.0",
+        "AssemblyVersion":  "0.2.6.0",
         "Description":  "/lookbook: a wardrobe of all your Glamourer designs with their pictures, in your Glamourer folders: apply one, open it in Glamourer, keep it on in an automation set. Also shows a picture of a Glamourer design or a Penumbra mod next to their window: the one you selected, or the one under the mouse, including in the design drop-downs of Glamourer\u0027s automation. Take the picture in game, paste it or pick a file.",
         "ApplicableVersion":  "any",
         "Tags":  [
@@ -162,6 +162,6 @@
         "IsHide":  false,
         "IsTestingExclusive":  false,
         "DownloadCount":  0,
-        "LastUpdate":  "1797986118"
+        "LastUpdate":  "1797988218"
     }
 ]
