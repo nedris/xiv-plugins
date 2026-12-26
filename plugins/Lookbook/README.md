@@ -1,0 +1,28 @@
+# Lookbook
+
+A wardrobe for your Glamourer designs: every outfit as a picture card, ready to put on. It also shows pictures of your designs and mods next to Glamourer's and Penumbra's windows.
+
+## Main features
+- **Picture cards**, one section per Glamourer folder. Drag them into the order you like, and hide the folders that are not outfits.
+- **Tag filters, like a clothing store**: Type, Top, Bottom, Shoes, Cut, Material, Style… They use Glamourer's own tags, and you can manage those from Lookbook.
+- **Put an outfit on** in one click, on yourself or your target, or keep it on through Glamourer's automation.
+- **Take the pictures in game**: a frame you can resize, and a camera position saved for every picture. Several pictures per design. You can also paste an image or pick a file.
+- **Large view**, to browse your designs one by one.
+- **Next to Glamourer and Penumbra**: the picture of the design or mod you select or point at.
+- **Controller support**.
+
+## Commands
+| Command | What it does |
+|---|---|
+| `/lookbook` | Opens or closes the wardrobe |
+| `/lookbook settings` | Settings |
+
+## Needs
+Glamourer. Penumbra is only needed for the pictures of mods.
+
+## Good to know
+- Deleting a tag in Lookbook removes it from Glamourer's list of tags; your designs keep it.
+- An update of Glamourer or Penumbra can break some features until Lookbook is updated.
+
+---
+Made by Nedris. [All the plugins and how to install them](../../README.md)
