@@ -81,7 +81,7 @@
         "IsTestingExclusive":  false,
         "DownloadCount":  0,
         "LastUpdate":  "1797966907",
-        "TestingAssemblyVersion":  "0.3.9.0",
+        "TestingAssemblyVersion":  "0.3.10.0",
         "TestingDalamudApiLevel":  15,
         "DownloadLinkTesting":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/SyncPriority/testing.zip"
     },
