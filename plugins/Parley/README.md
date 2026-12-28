@@ -8,6 +8,7 @@ One chat window: tabs for your channels (Say, Party, Free Company…), and a mes
 - **History of your tells**, back when you reopen a conversation. You can import your history from another messenger plugin.
 - **Select text with the mouse** across several messages, and copy it.
 - **Long messages**: keep typing past the game's limit, and the message is sent in parts.
+- **Auto-translate**: type the start of a phrase and press Tab to pick one of the game's own phrases. Each player reads it in their language.
 - **Links**: items, players, maps and web pages are clickable.
 - **Your style**: colors per channel, a color per player, text size, opacity, timestamps, a sound for new tells.
 - **Controller support**, like the game's own chat.

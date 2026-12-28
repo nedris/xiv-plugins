@@ -9,8 +9,9 @@ One place for Lightless Sync and Player Sync: who is synced around you, who is p
   - **VRAM**: pauses the heaviest players when video memory runs low, and can bring them back when there is room.
   - **Appearance**: by gender, race or both; as many rules as you like, each with its own name.
   - **Height**: shorter or taller than you allow.
+- **Profiles**: save your rules under a name, as many as you like, and switch in one click.
 - **Never paused**: friends, party members and Lightless preferred pairs (your choice), and your own ★ list.
-- **Paused**: everyone paused, by reason. They come back once no reason is left, or when you say so.
+- **Paused**: everyone paused, by reason. They come back once no reason is left, or when you say so. Synced twice still keeps a player you bring back in Lightless only.
 - **History** of every pause and return.
 - **"VRAM: X / Y GB"** in the server info bar.
 
