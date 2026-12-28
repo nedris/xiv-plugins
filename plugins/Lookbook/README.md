@@ -8,7 +8,7 @@ A wardrobe for your Glamourer designs: every outfit as a picture card, ready to 
 - **Put a design on, or take it off**, with the silhouette on its card: dark, you do not wear it; lit, you do. Several can be lit, an outfit and its accessories. It can also go on your target.
 - **Worn now**: a bar above the cards with everything you wear, put on in Lookbook or in Glamourer. Click a picture to go to its card, or its silhouette to take it off.
 - **Or wear it through Glamourer's automation**, so it stays on: choose the outfit line of an automation, and your outfits go there. With several automations it asks which one, and can remember it for each design.
-- **Place in automation**: right click on a card, then drag its picture onto a line of the automation to replace it, or between two lines to add one. Lookbook remembers where each design goes, and Undo takes back the last one. An accessory with no line yet asks where to go, so it does not take the place of your outfit.
+- **Place in automation**: right click on a card, then drag its picture onto a line of the automation to replace it, or between two lines to add one. Or click a line and choose: Replace, Insert above or Insert below. Lookbook remembers where each design goes, and Undo takes back the last one. An accessory with no line yet asks where to go, so it does not take the place of your outfit.
 - **Sort by what you wore**: worn recently, or never worn.
 - **Take the pictures in game**: a frame you can resize, and a camera position saved for every picture. Several pictures per design. You can also paste an image or pick a file.
 - **Large view**, to browse your designs one by one.
