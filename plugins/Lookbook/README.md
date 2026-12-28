@@ -5,9 +5,11 @@ A wardrobe for your Glamourer designs: every outfit as a picture card, ready to 
 ## Main features
 - **Picture cards**, one section per Glamourer folder. Drag them into the order you like, fold a folder with a click on its title, and hide the folders or the single designs you do not want to see.
 - **Tag filters, like a clothing store**: Type, Top, Bottom, Shoes, Accessories, Cut, Material, Style… They use Glamourer's own tags, and you can manage those from Lookbook.
-- **Put an outfit on** in one click, on yourself or your target.
-- **Or wear it through Glamourer's automation**, so it stays on: show Lookbook one line per automation, and Play puts the outfit there. With several automations it asks which one, and can remember it for each design.
-- **Sort by what you wore**: worn recently, or never worn. The outfit you have on is marked "Worn now".
+- **Put a design on, or take it off**, with the silhouette on its card: dark, you do not wear it; lit, you do. Several can be lit, an outfit and its accessories. It can also go on your target.
+- **Worn now**: a bar above the cards with everything you wear, put on in Lookbook or in Glamourer. Click a picture to go to its card, or its silhouette to take it off.
+- **Or wear it through Glamourer's automation**, so it stays on: choose the outfit line of an automation, and your outfits go there. With several automations it asks which one, and can remember it for each design.
+- **Place in automation**: right click on a card, then drag its picture onto a line of the automation to replace it, or between two lines to add one. Lookbook remembers where each design goes, and Undo takes back the last one. An accessory with no line yet asks where to go, so it does not take the place of your outfit.
+- **Sort by what you wore**: worn recently, or never worn.
 - **Take the pictures in game**: a frame you can resize, and a camera position saved for every picture. Several pictures per design. You can also paste an image or pick a file.
 - **Large view**, to browse your designs one by one.
 - **Next to Glamourer and Penumbra**: the picture of the design or mod you select or point at.
@@ -23,8 +25,9 @@ A wardrobe for your Glamourer designs: every outfit as a picture card, ready to 
 Glamourer. Penumbra is only needed for the pictures of mods.
 
 ## Good to know
-- Play puts the outfit on directly by default. To use automation, set the Play button to "Keep on in automation" in the settings (Wardrobe), then choose the lines (Automations).
-- Lookbook only changes the line you showed it: make it in Glamourer first. It never adds, moves or deletes one.
+- The silhouette puts a design on directly by default. To use automation, set the silhouette button to "Keep on in automation" in the settings (Wardrobe), then choose the outfit line (Automations). A right click on a card offers the automation in both cases.
+- Make the outfit line in Glamourer first. Lookbook adds a line only when you ask for it in "Place in automation", and never moves or deletes the others.
+- You can move the lines in Glamourer: Lookbook finds its own again, or asks you when it is not sure.
 - Deleting a tag in Lookbook removes it from Glamourer's list of tags; your designs keep it.
 - An update of Glamourer or Penumbra can break some features until Lookbook is updated.
 
