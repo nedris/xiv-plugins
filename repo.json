@@ -3,7 +3,7 @@
         "Author":  "Nedris",
         "Name":  "Waypoint",
         "InternalName":  "Waypoint",
-        "AssemblyVersion":  "0.2.34.0",
+        "AssemblyVersion":  "0.2.35.0",
         "Description":  "Replaces the vanilla teleport menu with a searchable window: English and French search, favorites with labels, recent destinations, housing shortcuts, custom aliases and /wp \u003cname\u003e to teleport from chat.",
         "ApplicableVersion":  "any",
         "Tags":  [
@@ -21,13 +21,11 @@
         "AcceptsFeedback":  true,
         "DownloadLinkInstall":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Waypoint/latest.zip",
         "DownloadLinkUpdate":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Waypoint/latest.zip",
+        "DownloadLinkTesting":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Waypoint/latest.zip",
         "IsHide":  false,
         "IsTestingExclusive":  false,
         "DownloadCount":  0,
-        "LastUpdate":  "1798067683",
-        "TestingAssemblyVersion":  "0.2.35.0",
-        "TestingDalamudApiLevel":  15,
-        "DownloadLinkTesting":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Waypoint/testing.zip"
+        "LastUpdate":  "1798417739"
     },
     {
         "Author":  "Nedris",
@@ -61,7 +59,7 @@
         "Author":  "Nedris",
         "Name":  "Sync Manager",
         "InternalName":  "SyncPriority",
-        "AssemblyVersion":  "0.3.8.0",
+        "AssemblyVersion":  "0.3.10.0",
         "Description":  "Sync Manager (formerly Sync Priority) drives Lightless Sync and Player Sync together. Around you: every synced player, their syncs, VRAM, gender and height. Rules that pause players for you: synced twice (keep Lightless only), VRAM (the heaviest players when video memory runs low, Player Sync first), appearance (gender, vanilla or as shown with mods) and height. One pause book: each player comes back once none of their reasons is left; friends, party members, preferred permissions and your own list are never paused. VRAM: X / Y GB in the server info bar.",
         "ApplicableVersion":  "any",
         "Tags":  [
@@ -77,20 +75,18 @@
         "AcceptsFeedback":  true,
         "DownloadLinkInstall":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/SyncPriority/latest.zip",
         "DownloadLinkUpdate":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/SyncPriority/latest.zip",
+        "DownloadLinkTesting":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/SyncPriority/latest.zip",
         "IsHide":  false,
         "IsTestingExclusive":  false,
         "DownloadCount":  0,
-        "LastUpdate":  "1797966907",
-        "TestingAssemblyVersion":  "0.3.10.0",
-        "TestingDalamudApiLevel":  15,
-        "DownloadLinkTesting":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/SyncPriority/testing.zip"
+        "LastUpdate":  "1798417739"
     },
     {
         "Author":  "Nedris",
         "Name":  "Parley",
         "InternalName":  "Parley",
-        "AssemblyVersion":  "0.1.58.0",
-        "Description":  "Replaces the game\u0027s chat window (optional). Public channels go in tabs you configure (General, Party, FC…); every private conversation gets its own sub-tab inside a Private tab, created as soon as a tell is sent or received, with unread counters, history kept on your PC and an optional sound. The input follows the tab: write in a conversation to send a tell, in Party to talk to your party.",
+        "AssemblyVersion":  "0.1.60.0",
+        "Description":  "Replaces the game\u0027s chat window (optional). Channel tabs you configure (General, Party, FC…); every private conversation gets its own sub-tab inside a Private tab, created as soon as a tell is sent or received, with unread counters, history kept on your PC and an optional sound. The input follows the tab: write in a conversation to send a tell, in Party to talk to your party. Tab writes the game\u0027s auto-translate phrases.",
         "ApplicableVersion":  "any",
         "Tags":  [
                      "chat",
@@ -108,13 +104,11 @@
         "AcceptsFeedback":  true,
         "DownloadLinkInstall":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Parley/latest.zip",
         "DownloadLinkUpdate":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Parley/latest.zip",
+        "DownloadLinkTesting":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Parley/latest.zip",
         "IsHide":  false,
         "IsTestingExclusive":  false,
         "DownloadCount":  0,
-        "LastUpdate":  "1798067683",
-        "TestingAssemblyVersion":  "0.1.60.0",
-        "TestingDalamudApiLevel":  15,
-        "DownloadLinkTesting":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Parley/testing.zip"
+        "LastUpdate":  "1798417739"
     },
     {
         "Author":  "Nedris",
