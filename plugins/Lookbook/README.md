@@ -3,8 +3,8 @@
 A wardrobe for your Glamourer designs: every outfit as a picture card, ready to put on. It also shows pictures of your designs and mods next to Glamourer's and Penumbra's windows.
 
 ## Main features
-- **Picture cards**, one section per Glamourer folder. Drag them into the order you like, and hide the folders that are not outfits.
-- **Tag filters, like a clothing store**: Type, Top, Bottom, Shoes, Cut, Material, Style… They use Glamourer's own tags, and you can manage those from Lookbook.
+- **Picture cards**, one section per Glamourer folder. Drag them into the order you like, fold a folder with a click on its title, and hide the folders or the single designs you do not want to see.
+- **Tag filters, like a clothing store**: Type, Top, Bottom, Shoes, Accessories, Cut, Material, Style… They use Glamourer's own tags, and you can manage those from Lookbook.
 - **Put an outfit on** in one click, on yourself or your target.
 - **Or wear it through Glamourer's automation**, so it stays on: show Lookbook one line per automation, and Play puts the outfit there. With several automations it asks which one, and can remember it for each design.
 - **Sort by what you wore**: worn recently, or never worn. The outfit you have on is marked "Worn now".
