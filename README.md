@@ -17,7 +17,7 @@ save, then install from the plugin installer. Click a plugin's name below for wh
 | [**Sync Manager**](plugins/SyncPriority/README.md) | `/syncmanager` | Manages Lightless Sync and Player Sync together: who is synced around you, and rules to pause them (synced twice, VRAM, appearance…). |
 | [**Parley**](plugins/Parley/README.md) | `/parley` | Chat replacement: tabs for your channels, one conversation per player for your tells, local history. |
 | [**Chronicle**](plugins/Chronicle/README.md) | `/chronicle` | Achievement log replacement: search, filters, progress, recently completed. |
-| [**Lookbook**](plugins/Lookbook/README.md) | `/lookbook` | A wardrobe of your Glamourer designs with their pictures, tag filters, and pictures next to Glamourer's and Penumbra's windows. |
+| [**Lookbook**](plugins/Lookbook/README.md) | `/lookbook` | A wardrobe of your Glamourer designs with their pictures and tag filters, worn in one click or through automation, and pictures next to Glamourer's and Penumbra's windows. |
 
 Made by Nedris. The plugins are unofficial, and not affiliated with Square Enix: third-party tools are against the game's terms, use them at your own risk.
 
