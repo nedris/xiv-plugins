@@ -4,6 +4,7 @@ A wardrobe for your Glamourer designs: every outfit as a picture card, ready to 
 
 ## Main features
 - **Picture cards**, one section per Glamourer folder. Drag them into the order you like, fold a folder with a click on its title, and hide the folders or the single designs you do not want to see.
+- **Cards of one shape, or each with the shape of its picture**, like a gallery where every row fills the width (settings, Wardrobe).
 - **Tag filters, like a clothing store**: Type, Top, Bottom, Shoes, Accessories, Cut, Material, Style… They use Glamourer's own tags, and you can manage those from Lookbook.
 - **Put a design on, or take it off**, with the silhouette on its card: dark, you do not wear it; lit, you do. Several can be lit, an outfit and its accessories. It can also go on your target.
 - **Worn now**: everything you wear, put on in Lookbook or in Glamourer, in a column on the right of the cards or a bar above them. Click a picture to go to its card, or its silhouette to take it off. It folds when you want more room.
