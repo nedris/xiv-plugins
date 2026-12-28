@@ -162,7 +162,7 @@
         "IsTestingExclusive":  false,
         "DownloadCount":  0,
         "LastUpdate":  "1798471862",
-        "TestingAssemblyVersion":  "0.5.14.0",
+        "TestingAssemblyVersion":  "0.5.15.0",
         "TestingDalamudApiLevel":  15,
         "DownloadLinkTesting":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Lookbook/testing.zip"
     }
