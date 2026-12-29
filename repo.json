@@ -21,11 +21,13 @@
         "AcceptsFeedback":  true,
         "DownloadLinkInstall":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Waypoint/latest.zip",
         "DownloadLinkUpdate":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Waypoint/latest.zip",
-        "DownloadLinkTesting":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Waypoint/latest.zip",
         "IsHide":  false,
         "IsTestingExclusive":  false,
         "DownloadCount":  0,
-        "LastUpdate":  "1798508783"
+        "LastUpdate":  "1798508783",
+        "TestingAssemblyVersion":  "0.2.37.0",
+        "TestingDalamudApiLevel":  15,
+        "DownloadLinkTesting":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Waypoint/testing.zip"
     },
     {
         "Author":  "Nedris",
@@ -77,11 +79,13 @@
         "AcceptsFeedback":  true,
         "DownloadLinkInstall":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/SyncPriority/latest.zip",
         "DownloadLinkUpdate":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/SyncPriority/latest.zip",
-        "DownloadLinkTesting":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/SyncPriority/latest.zip",
         "IsHide":  false,
         "IsTestingExclusive":  false,
         "DownloadCount":  0,
-        "LastUpdate":  "1798508783"
+        "LastUpdate":  "1798508783",
+        "TestingAssemblyVersion":  "0.3.12.0",
+        "TestingDalamudApiLevel":  15,
+        "DownloadLinkTesting":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/SyncPriority/testing.zip"
     },
     {
         "Author":  "Nedris",
@@ -107,11 +111,13 @@
         "AcceptsFeedback":  true,
         "DownloadLinkInstall":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Parley/latest.zip",
         "DownloadLinkUpdate":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Parley/latest.zip",
-        "DownloadLinkTesting":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Parley/latest.zip",
         "IsHide":  false,
         "IsTestingExclusive":  false,
         "DownloadCount":  0,
-        "LastUpdate":  "1798508783"
+        "LastUpdate":  "1798508783",
+        "TestingAssemblyVersion":  "0.1.62.0",
+        "TestingDalamudApiLevel":  15,
+        "DownloadLinkTesting":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Parley/testing.zip"
     },
     {
         "Author":  "Nedris",
@@ -134,11 +140,13 @@
         "AcceptsFeedback":  true,
         "DownloadLinkInstall":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Chronicle/latest.zip",
         "DownloadLinkUpdate":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Chronicle/latest.zip",
-        "DownloadLinkTesting":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Chronicle/latest.zip",
         "IsHide":  false,
         "IsTestingExclusive":  false,
         "DownloadCount":  0,
-        "LastUpdate":  "1798508783"
+        "LastUpdate":  "1798508783",
+        "TestingAssemblyVersion":  "0.1.35.0",
+        "TestingDalamudApiLevel":  15,
+        "DownloadLinkTesting":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Chronicle/testing.zip"
     },
     {
         "Author":  "Nedris",
