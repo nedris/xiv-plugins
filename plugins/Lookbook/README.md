@@ -8,11 +8,11 @@ A wardrobe for your Glamourer designs: every outfit as a picture card, ready to 
 - **Tag filters, like a clothing store**: Type, Top, Bottom, Shoes, Accessories, Cut, Material, Style… They use Glamourer's own tags, and you can manage those from Lookbook.
 - **Put a design on, or take it off**, with the silhouette on its card: dark, you do not wear it; lit, you do. Several can be lit, an outfit and its accessories. It can also go on your target.
 - **Worn now**: everything you wear, put on in Lookbook or in Glamourer, in a column on the right of the cards or a bar above them. Click a picture to go to its card, or its silhouette to take it off. It folds when you want more room.
-- **Your automation at hand**, in the same place: turn it on or off, use another one, turn its lines on or off one by one. Drop a card on a line to replace its design or add a new line.
+- **Your automation at hand**, in the same place: turn it on or off, use another one, turn its lines on or off one by one. Drop a card on a line to replace its design or add a new line. Show both parts or only one, and choose which comes first (settings, Wardrobe). On the right, drag the edge of the bar to change its width.
 - **Or wear it through Glamourer's automation**, so it stays on: choose the outfit line of an automation, and your outfits go there. With several automations it asks which one, and can remember it for each design.
 - **Place in automation**: right click on a card, then drag its picture onto a line of the automation to replace it, or between two lines to add one. Or click a line and choose: Replace, Insert above or Insert below. Lookbook remembers where each design goes, and Undo takes back the last one. An accessory with no line yet asks where to go, so it does not take the place of your outfit.
 - **Sort by what you wore**: worn recently, or never worn.
-- **Take the pictures in game**: a frame you can resize, and a camera position saved for every picture. Several pictures per design: the arrows on a card choose the one it shows. You can also paste an image or pick a file.
+- **Take the pictures in game**: a click on the camera shows a frame over the game. Move it, resize it, turn the camera, then take the picture (Alt + click takes it at once). Frames and a camera position can be saved. Several pictures per design: the arrows on a card choose the one it shows. You can also paste an image or pick a file.
 - **Large view**, to browse your designs one by one.
 - **Next to Glamourer and Penumbra**: the picture of the design or mod you select or point at.
 - **Controller support**.
