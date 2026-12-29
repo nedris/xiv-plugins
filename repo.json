@@ -25,7 +25,7 @@
         "IsTestingExclusive":  false,
         "DownloadCount":  0,
         "LastUpdate":  "1798508783",
-        "TestingAssemblyVersion":  "0.2.37.0",
+        "TestingAssemblyVersion":  "0.2.38.0",
         "TestingDalamudApiLevel":  15,
         "DownloadLinkTesting":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Waypoint/testing.zip"
     },
@@ -52,11 +52,13 @@
         "AcceptsFeedback":  true,
         "DownloadLinkInstall":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Proximity/latest.zip",
         "DownloadLinkUpdate":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Proximity/latest.zip",
-        "DownloadLinkTesting":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Proximity/latest.zip",
         "IsHide":  false,
         "IsTestingExclusive":  false,
         "DownloadCount":  0,
-        "LastUpdate":  "1798508783"
+        "LastUpdate":  "1798508783",
+        "TestingAssemblyVersion":  "1.2.60.0",
+        "TestingDalamudApiLevel":  15,
+        "DownloadLinkTesting":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Proximity/testing.zip"
     },
     {
         "Author":  "Nedris",
@@ -83,7 +85,7 @@
         "IsTestingExclusive":  false,
         "DownloadCount":  0,
         "LastUpdate":  "1798508783",
-        "TestingAssemblyVersion":  "0.3.12.0",
+        "TestingAssemblyVersion":  "0.3.13.0",
         "TestingDalamudApiLevel":  15,
         "DownloadLinkTesting":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/SyncPriority/testing.zip"
     },
@@ -115,7 +117,7 @@
         "IsTestingExclusive":  false,
         "DownloadCount":  0,
         "LastUpdate":  "1798508783",
-        "TestingAssemblyVersion":  "0.1.62.0",
+        "TestingAssemblyVersion":  "0.1.63.0",
         "TestingDalamudApiLevel":  15,
         "DownloadLinkTesting":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Parley/testing.zip"
     },
@@ -144,7 +146,7 @@
         "IsTestingExclusive":  false,
         "DownloadCount":  0,
         "LastUpdate":  "1798508783",
-        "TestingAssemblyVersion":  "0.1.35.0",
+        "TestingAssemblyVersion":  "0.1.36.0",
         "TestingDalamudApiLevel":  15,
         "DownloadLinkTesting":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Chronicle/testing.zip"
     },
@@ -171,10 +173,12 @@
         "AcceptsFeedback":  true,
         "DownloadLinkInstall":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Lookbook/latest.zip",
         "DownloadLinkUpdate":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Lookbook/latest.zip",
-        "DownloadLinkTesting":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Lookbook/latest.zip",
         "IsHide":  false,
         "IsTestingExclusive":  false,
         "DownloadCount":  0,
-        "LastUpdate":  "1798569257"
+        "LastUpdate":  "1798569257",
+        "TestingAssemblyVersion":  "0.5.27.0",
+        "TestingDalamudApiLevel":  15,
+        "DownloadLinkTesting":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Lookbook/testing.zip"
     }
 ]
