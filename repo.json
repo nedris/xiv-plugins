@@ -3,7 +3,7 @@
         "Author":  "Nedris",
         "Name":  "Waypoint",
         "InternalName":  "Waypoint",
-        "AssemblyVersion":  "0.2.35.0",
+        "AssemblyVersion":  "0.2.36.0",
         "Description":  "Replaces the vanilla teleport menu with a searchable window: English and French search, favorites with labels, recent destinations, housing shortcuts, custom aliases and /wp \u003cname\u003e to teleport from chat.",
         "ApplicableVersion":  "any",
         "Tags":  [
@@ -21,19 +21,17 @@
         "AcceptsFeedback":  true,
         "DownloadLinkInstall":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Waypoint/latest.zip",
         "DownloadLinkUpdate":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Waypoint/latest.zip",
+        "DownloadLinkTesting":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Waypoint/latest.zip",
         "IsHide":  false,
         "IsTestingExclusive":  false,
         "DownloadCount":  0,
-        "LastUpdate":  "1798417739",
-        "TestingAssemblyVersion":  "0.2.36.0",
-        "TestingDalamudApiLevel":  15,
-        "DownloadLinkTesting":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Waypoint/testing.zip"
+        "LastUpdate":  "1798508783"
     },
     {
         "Author":  "Nedris",
         "Name":  "Proximity",
         "InternalName":  "Proximity",
-        "AssemblyVersion":  "1.2.58.0",
+        "AssemblyVersion":  "1.2.59.0",
         "Description":  "Lists nearby players with their world and Free Company tag, colored by party, friend list and Player Sync / Lightless Sync status, and shows who is targeting you with a short history, the emotes they used on you and an optional sound. Also a player search in one window.",
         "ApplicableVersion":  "any",
         "Tags":  [
@@ -47,23 +45,22 @@
         "LoadSync":  false,
         "CanUnloadAsync":  false,
         "LoadPriority":  0,
+        "IconUrl":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Proximity/icon.png",
         "Punchline":  "Nearby players and who is targeting you, in one window.",
         "AcceptsFeedback":  true,
         "DownloadLinkInstall":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Proximity/latest.zip",
         "DownloadLinkUpdate":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Proximity/latest.zip",
+        "DownloadLinkTesting":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Proximity/latest.zip",
         "IsHide":  false,
         "IsTestingExclusive":  false,
         "DownloadCount":  0,
-        "LastUpdate":  "1798410984",
-        "TestingAssemblyVersion":  "1.2.59.0",
-        "TestingDalamudApiLevel":  15,
-        "DownloadLinkTesting":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Proximity/testing.zip"
+        "LastUpdate":  "1798508783"
     },
     {
         "Author":  "Nedris",
         "Name":  "Sync Manager",
         "InternalName":  "SyncPriority",
-        "AssemblyVersion":  "0.3.10.0",
+        "AssemblyVersion":  "0.3.11.0",
         "Description":  "Sync Manager (formerly Sync Priority) drives Lightless Sync and Player Sync together. Around you: every synced player, their syncs, VRAM, gender and height. Rules that pause players for you: synced twice (keep Lightless only), VRAM (the heaviest players when video memory runs low, Player Sync first), appearance (gender, vanilla or as shown with mods) and height. One pause book: each player comes back once none of their reasons is left; friends, party members, preferred permissions and your own list are never paused. VRAM: X / Y GB in the server info bar.",
         "ApplicableVersion":  "any",
         "Tags":  [
@@ -75,23 +72,22 @@
         "LoadSync":  false,
         "CanUnloadAsync":  false,
         "LoadPriority":  0,
+        "IconUrl":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/SyncPriority/icon.png",
         "Punchline":  "One place for Lightless Sync and Player Sync: who is synced around you, who is paused and why, and the rules that pause them.",
         "AcceptsFeedback":  true,
         "DownloadLinkInstall":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/SyncPriority/latest.zip",
         "DownloadLinkUpdate":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/SyncPriority/latest.zip",
+        "DownloadLinkTesting":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/SyncPriority/latest.zip",
         "IsHide":  false,
         "IsTestingExclusive":  false,
         "DownloadCount":  0,
-        "LastUpdate":  "1798417739",
-        "TestingAssemblyVersion":  "0.3.11.0",
-        "TestingDalamudApiLevel":  15,
-        "DownloadLinkTesting":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/SyncPriority/testing.zip"
+        "LastUpdate":  "1798508783"
     },
     {
         "Author":  "Nedris",
         "Name":  "Parley",
         "InternalName":  "Parley",
-        "AssemblyVersion":  "0.1.60.0",
+        "AssemblyVersion":  "0.1.61.0",
         "Description":  "Replaces the game\u0027s chat window (optional). Channel tabs you configure (General, Party, FC…); every private conversation gets its own sub-tab inside a Private tab, created as soon as a tell is sent or received, with unread counters, history kept on your PC and an optional sound. The input follows the tab: write in a conversation to send a tell, in Party to talk to your party. Tab writes the game\u0027s auto-translate phrases.",
         "ApplicableVersion":  "any",
         "Tags":  [
@@ -106,23 +102,22 @@
         "LoadSync":  false,
         "CanUnloadAsync":  false,
         "LoadPriority":  0,
+        "IconUrl":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Parley/icon.png",
         "Punchline":  "One chat window, with a tab for each private conversation.",
         "AcceptsFeedback":  true,
         "DownloadLinkInstall":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Parley/latest.zip",
         "DownloadLinkUpdate":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Parley/latest.zip",
+        "DownloadLinkTesting":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Parley/latest.zip",
         "IsHide":  false,
         "IsTestingExclusive":  false,
         "DownloadCount":  0,
-        "LastUpdate":  "1798417739",
-        "TestingAssemblyVersion":  "0.1.61.0",
-        "TestingDalamudApiLevel":  15,
-        "DownloadLinkTesting":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Parley/testing.zip"
+        "LastUpdate":  "1798508783"
     },
     {
         "Author":  "Nedris",
         "Name":  "Chronicle",
         "InternalName":  "Chronicle",
-        "AssemblyVersion":  "0.1.33.0",
+        "AssemblyVersion":  "0.1.34.0",
         "Description":  "Replaces the vanilla achievement log with a searchable window: the game\u0027s categories, search across names, descriptions, categories and rewards (in the game\u0027s language and English), filters (status, rewards, sort), progress, recently completed, and controller support.",
         "ApplicableVersion":  "any",
         "Tags":  [
@@ -134,23 +129,22 @@
         "LoadSync":  false,
         "CanUnloadAsync":  false,
         "LoadPriority":  0,
+        "IconUrl":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Chronicle/icon.png",
         "Punchline":  "A searchable achievement log.",
         "AcceptsFeedback":  true,
         "DownloadLinkInstall":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Chronicle/latest.zip",
         "DownloadLinkUpdate":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Chronicle/latest.zip",
+        "DownloadLinkTesting":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Chronicle/latest.zip",
         "IsHide":  false,
         "IsTestingExclusive":  false,
         "DownloadCount":  0,
-        "LastUpdate":  "1792939369",
-        "TestingAssemblyVersion":  "0.1.34.0",
-        "TestingDalamudApiLevel":  15,
-        "DownloadLinkTesting":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Chronicle/testing.zip"
+        "LastUpdate":  "1798508783"
     },
     {
         "Author":  "Nedris",
         "Name":  "Lookbook",
         "InternalName":  "Lookbook",
-        "AssemblyVersion":  "0.5.20.0",
+        "AssemblyVersion":  "0.5.21.0",
         "Description":  "/lookbook: a wardrobe of all your Glamourer designs with their pictures, in your Glamourer folders: apply one, open it in Glamourer, keep it on in an automation set. Also shows a picture of a Glamourer design or a Penumbra mod next to their window: the one you selected, or the one under the mouse, including in the design drop-downs of Glamourer\u0027s automation. Take the picture in game, paste it or pick a file.",
         "ApplicableVersion":  "any",
         "Tags":  [
@@ -164,16 +158,15 @@
         "LoadSync":  false,
         "CanUnloadAsync":  false,
         "LoadPriority":  0,
+        "IconUrl":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Lookbook/icon.png",
         "Punchline":  "A wardrobe of your Glamourer designs, and pictures of your designs and Penumbra mods.",
         "AcceptsFeedback":  true,
         "DownloadLinkInstall":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Lookbook/latest.zip",
         "DownloadLinkUpdate":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Lookbook/latest.zip",
+        "DownloadLinkTesting":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Lookbook/latest.zip",
         "IsHide":  false,
         "IsTestingExclusive":  false,
         "DownloadCount":  0,
-        "LastUpdate":  "1798505973",
-        "TestingAssemblyVersion":  "0.5.21.0",
-        "TestingDalamudApiLevel":  15,
-        "DownloadLinkTesting":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Lookbook/testing.zip"
+        "LastUpdate":  "1798508783"
     }
 ]
