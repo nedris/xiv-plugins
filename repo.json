@@ -25,7 +25,7 @@
         "IsTestingExclusive":  false,
         "DownloadCount":  0,
         "LastUpdate":  "1798576145",
-        "TestingAssemblyVersion":  "0.2.40.0",
+        "TestingAssemblyVersion":  "0.2.41.0",
         "TestingDalamudApiLevel":  15,
         "DownloadLinkTesting":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Waypoint/testing.zip"
     },
