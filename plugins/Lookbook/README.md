@@ -19,6 +19,7 @@ A wardrobe for your Glamourer designs: every outfit as a picture card, ready to 
 - **Unused pictures** (settings): the pictures left by deleted designs and colors, to send to the Windows recycle bin or give to another design. Lookbook never deletes them by itself.
 - **Large view**, to browse your designs one by one.
 - **Next to Glamourer and Penumbra**: the picture of the design or mod you select or point at.
+- **A picture for the options of a mod**: in the panel next to Penumbra, the list button lets you choose which options should have one (none by default). In Penumbra, each of them then has an icon after its name: a camera to take its picture, a gold image to see it large. Point at the option to see its picture in the panel.
 - **Controller support**.
 
 ## Commands
@@ -35,6 +36,7 @@ Glamourer. Penumbra is only needed for the pictures of mods, View mods and the m
 - Make the outfit line in Glamourer first. Lookbook adds a line only when you ask for it (in "Place in automation", or by dropping a card on the automation), and never moves or deletes the others.
 - You can move the lines in Glamourer: Lookbook finds its own again, or asks you when it is not sure.
 - Deleting a tag in Lookbook removes it from Glamourer's list of tags; your designs keep it.
+- The pictures of a mod's options are kept in the mod's own folder, in `lookbook` and `lookbook.json`.
 - An update of Glamourer or Penumbra can break some features until Lookbook is updated.
 
 ---
