@@ -3,7 +3,7 @@
         "Author":  "Nedris",
         "Name":  "Waypoint",
         "InternalName":  "Waypoint",
-        "AssemblyVersion":  "0.2.39.0",
+        "AssemblyVersion":  "0.2.41.0",
         "Description":  "Replaces the vanilla teleport menu with a searchable window: English and French search, favorites with labels, recent destinations, housing shortcuts, custom aliases and /wp \u003cname\u003e to teleport from chat.",
         "ApplicableVersion":  "any",
         "Tags":  [
@@ -21,13 +21,11 @@
         "AcceptsFeedback":  true,
         "DownloadLinkInstall":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Waypoint/latest.zip",
         "DownloadLinkUpdate":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Waypoint/latest.zip",
+        "DownloadLinkTesting":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Waypoint/latest.zip",
         "IsHide":  false,
         "IsTestingExclusive":  false,
         "DownloadCount":  0,
-        "LastUpdate":  "1798576145",
-        "TestingAssemblyVersion":  "0.2.41.0",
-        "TestingDalamudApiLevel":  15,
-        "DownloadLinkTesting":  "https://raw.githubusercontent.com/nedris/xiv-plugins/main/plugins/Waypoint/testing.zip"
+        "LastUpdate":  "1798690704"
     },
     {
         "Author":  "Nedris",
