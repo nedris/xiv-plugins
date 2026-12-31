@@ -9,7 +9,7 @@ A faster, searchable teleport menu. It replaces the game's: your usual key or ho
 - **Friends' estates**: pick a friend on your current world, see their estates, click one to teleport.
 - **Your own estates**, even from another world (with Lifestream).
 - **Addresses** (with Lifestream): save any house or apartment, with a note, and go there in one click.
-- **Worlds** (with Lifestream): change world or go back home. It lists the worlds of the region you are in.
+- **Worlds** (with Lifestream): change world, or go back home, even from another region. The worlds of the region you are in, sorted by data center.
 - **Keyboard and controller**: type, arrows, Enter; or the D-pad.
 
 ## Commands
